@@ -837,23 +837,6 @@
         ],
         "SCFI": [
             {
-                "date": "2025-11-28",
-                "SCFI_Composite_Index": 1403,
-                "SCFI_US_West_Coast": 1632,
-                "SCFI_US_East_Coast": 2428,
-                "SCFI_North_Europe": 1404,
-                "SCFI_Mediterranean": 2232,
-                "SCFI_Southeast_Asia": 540,
-                "SCFI_Middle_East": 1697,
-                "SCFI_Australia_New_Zealand": 1314,
-                "SCFI_South_America": 1832,
-                "SCFI_Japan_West_Coast": 312.0,
-                "SCFI_Japan_East_Coast": 321,
-                "SCFI_Korea": 143,
-                "SCFI_East_West_Africa": 3493,
-                "SCFI_South_Africa": 2296
-            },
-            {
                 "date": "2025-12-05",
                 "SCFI_Composite_Index": 1398,
                 "SCFI_US_West_Coast": 1550,
@@ -2441,22 +2424,6 @@
         ],
         "FBX": [
             {
-                "date": "2025-11-28",
-                "FBX_Composite_Index": 1800,
-                "FBX_China_EA_US_West_Coast": 1715,
-                "FBX_US_West_Coast_China_EA": 331,
-                "FBX_China_EA_US_East_Coast": 2863,
-                "FBX_US_East_Coast_China_EA": 479,
-                "FBX_China_EA_North_Europe": 2467,
-                "FBX_North_Europe_China_EA": 402,
-                "FBX_China_EA_Mediterranean": 2930,
-                "FBX_Mediterranean_China_EA": 475,
-                "FBX_US_East_Coast_North_Europe": 568,
-                "FBX_North_Europe_US_East_Coast": 1736,
-                "FBX_Europe_South_America_East_Coast": 806,
-                "FBX_Europe_South_America_West_Coast": 2346
-            },
-            {
                 "date": "2025-12-05",
                 "FBX_Composite_Index": 1944,
                 "FBX_China_EA_US_West_Coast": 2096,
@@ -3290,18 +3257,6 @@
             }
         ],
         "XSI": [
-            {
-                "date": "2025-11-28",
-                "XSI_Composite_Index": 1205,
-                "XSI_East_Asia_North_Europe": 2313,
-                "XSI_North_Europe_East_Asia": 140,
-                "XSI_East_Asia_US_West_Coast": 1887,
-                "XSI_US_West_Coast_East_Asia": 637,
-                "XSI_East_Asia_South_America_East_Coast": 1993,
-                "XSI_North_Europe_US_East_Coast": 1578,
-                "XSI_US_East_Coast_North_Europe": 603,
-                "XSI_North_Europe_South_America_East_Coast": 486
-            },
             {
                 "date": "2025-12-03",
                 "XSI_Composite_Index": 1242,
@@ -6016,10 +5971,6 @@
             }
         ],
         "MBCI": [
-            {
-                "date": "2025-11-28",
-                "MBCI_Value": 1121
-            },
             {
                 "date": "2025-12-05",
                 "MBCI_Value": 1121
