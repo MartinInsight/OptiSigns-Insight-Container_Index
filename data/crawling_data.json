@@ -833,6 +833,23 @@
                 "KCCI_China": 52,
                 "KCCI_Japan": 217,
                 "KCCI_Southeast_Asia": 1679
+            },
+            {
+                "date": "2026-11-30",
+                "KCCI_Composite_Index": 4303,
+                "KCCI_US_West_Coast": 7421,
+                "KCCI_US_East_Coast": 9635,
+                "KCCI_Europe": 3467,
+                "KCCI_Mediterranean": 4869,
+                "KCCI_Middle_East": 8903,
+                "KCCI_Australia": 4535,
+                "KCCI_South_America_East_Coast": 4140,
+                "KCCI_South_America_West_Coast": 5448,
+                "KCCI_South_Africa": 6307,
+                "KCCI_West_Africa": 5328,
+                "KCCI_China": 52,
+                "KCCI_Japan": 216,
+                "KCCI_Southeast_Asia": 1642
             }
         ],
         "SCFI": [
@@ -1651,6 +1668,23 @@
                 "SCFI_Korea": 284,
                 "SCFI_East_West_Africa": 4465,
                 "SCFI_South_Africa": 5629
+            },
+            {
+                "date": "2026-11-27",
+                "SCFI_Composite_Index": 3570,
+                "SCFI_US_West_Coast": 6357,
+                "SCFI_US_East_Coast": 8262,
+                "SCFI_North_Europe": 2435,
+                "SCFI_Mediterranean": 4261,
+                "SCFI_Southeast_Asia": 1208,
+                "SCFI_Middle_East": 6786,
+                "SCFI_Australia_New_Zealand": 1667,
+                "SCFI_South_America": 3612,
+                "SCFI_Japan_West_Coast": 328.0,
+                "SCFI_Japan_East_Coast": 332,
+                "SCFI_Korea": 289,
+                "SCFI_East_West_Africa": 4292,
+                "SCFI_South_Africa": 5846
             }
         ],
         "WCI": [
@@ -6192,111 +6226,111 @@
             "rows": [
                 {
                     "route": "KCCI_종합지수",
-                    "current_index": 4429.0,
-                    "previous_index": 4608.0,
+                    "current_index": 4303.0,
+                    "previous_index": 4429.0,
                     "weekly_change": {
-                        "value": "-179.0",
-                        "percentage": "-3.88%",
+                        "value": "-126.0",
+                        "percentage": "-2.84%",
                         "color_class": "text-blue-500"
                     }
                 },
                 {
                     "route": "KCCI_미주서안",
-                    "current_index": 7772.0,
-                    "previous_index": 8210.0,
+                    "current_index": 7421.0,
+                    "previous_index": 7772.0,
                     "weekly_change": {
-                        "value": "-438.0",
-                        "percentage": "-5.33%",
+                        "value": "-351.0",
+                        "percentage": "-4.52%",
                         "color_class": "text-blue-500"
                     }
                 },
                 {
                     "route": "KCCI_미주동안",
-                    "current_index": 10202.0,
-                    "previous_index": 11092.0,
+                    "current_index": 9635.0,
+                    "previous_index": 10202.0,
                     "weekly_change": {
-                        "value": "-890.0",
-                        "percentage": "-8.02%",
+                        "value": "-567.0",
+                        "percentage": "-5.56%",
                         "color_class": "text-blue-500"
                     }
                 },
                 {
                     "route": "KCCI_유럽",
-                    "current_index": 3408.0,
-                    "previous_index": 3519.0,
+                    "current_index": 3467.0,
+                    "previous_index": 3408.0,
                     "weekly_change": {
-                        "value": "-111.0",
-                        "percentage": "-3.15%",
-                        "color_class": "text-blue-500"
+                        "value": "59.0",
+                        "percentage": "1.73%",
+                        "color_class": "text-red-500"
                     }
                 },
                 {
                     "route": "KCCI_지중해",
-                    "current_index": 4694.0,
-                    "previous_index": 4300.0,
+                    "current_index": 4869.0,
+                    "previous_index": 4694.0,
                     "weekly_change": {
-                        "value": "394.0",
-                        "percentage": "9.16%",
+                        "value": "175.0",
+                        "percentage": "3.73%",
                         "color_class": "text-red-500"
                     }
                 },
                 {
                     "route": "KCCI_중동",
-                    "current_index": 8823.0,
-                    "previous_index": 8837.0,
+                    "current_index": 8903.0,
+                    "previous_index": 8823.0,
                     "weekly_change": {
-                        "value": "-14.0",
-                        "percentage": "-0.16%",
-                        "color_class": "text-blue-500"
+                        "value": "80.0",
+                        "percentage": "0.91%",
+                        "color_class": "text-red-500"
                     }
                 },
                 {
                     "route": "KCCI_호주",
-                    "current_index": 4618.0,
-                    "previous_index": 4847.0,
+                    "current_index": 4535.0,
+                    "previous_index": 4618.0,
                     "weekly_change": {
-                        "value": "-229.0",
-                        "percentage": "-4.72%",
+                        "value": "-83.0",
+                        "percentage": "-1.80%",
                         "color_class": "text-blue-500"
                     }
                 },
                 {
                     "route": "KCCI_남미동안",
-                    "current_index": 4539.0,
-                    "previous_index": 4890.0,
+                    "current_index": 4140.0,
+                    "previous_index": 4539.0,
                     "weekly_change": {
-                        "value": "-351.0",
-                        "percentage": "-7.18%",
+                        "value": "-399.0",
+                        "percentage": "-8.79%",
                         "color_class": "text-blue-500"
                     }
                 },
                 {
                     "route": "KCCI_남미서안",
-                    "current_index": 5745.0,
-                    "previous_index": 6008.0,
+                    "current_index": 5448.0,
+                    "previous_index": 5745.0,
                     "weekly_change": {
-                        "value": "-263.0",
-                        "percentage": "-4.38%",
+                        "value": "-297.0",
+                        "percentage": "-5.17%",
                         "color_class": "text-blue-500"
                     }
                 },
                 {
                     "route": "KCCI_남아프리카",
-                    "current_index": 6026.0,
-                    "previous_index": 5760.0,
+                    "current_index": 6307.0,
+                    "previous_index": 6026.0,
                     "weekly_change": {
-                        "value": "266.0",
-                        "percentage": "4.62%",
+                        "value": "281.0",
+                        "percentage": "4.66%",
                         "color_class": "text-red-500"
                     }
                 },
                 {
                     "route": "KCCI_서아프리카",
-                    "current_index": 5276.0,
-                    "previous_index": 5142.0,
+                    "current_index": 5328.0,
+                    "previous_index": 5276.0,
                     "weekly_change": {
-                        "value": "134.0",
-                        "percentage": "2.61%",
+                        "value": "52.0",
+                        "percentage": "0.99%",
                         "color_class": "text-red-500"
                     }
                 },
@@ -6312,21 +6346,21 @@
                 },
                 {
                     "route": "KCCI_일본",
-                    "current_index": 217.0,
+                    "current_index": 216.0,
                     "previous_index": 217.0,
                     "weekly_change": {
-                        "value": "0.0",
-                        "percentage": "0.00%",
-                        "color_class": "text-gray-700"
+                        "value": "-1.0",
+                        "percentage": "-0.46%",
+                        "color_class": "text-blue-500"
                     }
                 },
                 {
                     "route": "KCCI_동남아시아",
-                    "current_index": 1679.0,
-                    "previous_index": 1686.0,
+                    "current_index": 1642.0,
+                    "previous_index": 1679.0,
                     "weekly_change": {
-                        "value": "-7.0",
-                        "percentage": "-0.42%",
+                        "value": "-37.0",
+                        "percentage": "-2.20%",
                         "color_class": "text-blue-500"
                     }
                 }
@@ -6342,92 +6376,92 @@
             "rows": [
                 {
                     "route": "SCFI_종합지수",
-                    "current_index": 3504.0,
-                    "previous_index": 3572.0,
+                    "current_index": 3570.0,
+                    "previous_index": 3504.0,
                     "weekly_change": {
-                        "value": "-68.0",
-                        "percentage": "-1.90%",
-                        "color_class": "text-blue-500"
+                        "value": "66.0",
+                        "percentage": "1.88%",
+                        "color_class": "text-red-500"
                     }
                 },
                 {
                     "route": "SCFI_미주서안",
-                    "current_index": 6711.0,
-                    "previous_index": 7111.0,
+                    "current_index": 6357.0,
+                    "previous_index": 6711.0,
                     "weekly_change": {
-                        "value": "-400.0",
-                        "percentage": "-5.63%",
+                        "value": "-354.0",
+                        "percentage": "-5.27%",
                         "color_class": "text-blue-500"
                     }
                 },
                 {
                     "route": "SCFI_미주동안",
-                    "current_index": 8776.0,
-                    "previous_index": 9387.0,
+                    "current_index": 8262.0,
+                    "previous_index": 8776.0,
                     "weekly_change": {
-                        "value": "-611.0",
-                        "percentage": "-6.51%",
+                        "value": "-514.0",
+                        "percentage": "-5.86%",
                         "color_class": "text-blue-500"
                     }
                 },
                 {
                     "route": "SCFI_북유럽",
-                    "current_index": 2253.0,
-                    "previous_index": 2291.0,
+                    "current_index": 2435.0,
+                    "previous_index": 2253.0,
                     "weekly_change": {
-                        "value": "-38.0",
-                        "percentage": "-1.66%",
-                        "color_class": "text-blue-500"
+                        "value": "182.0",
+                        "percentage": "8.08%",
+                        "color_class": "text-red-500"
                     }
                 },
                 {
                     "route": "SCFI_지중해",
-                    "current_index": 3678.0,
-                    "previous_index": 3619.0,
+                    "current_index": 4261.0,
+                    "previous_index": 3678.0,
                     "weekly_change": {
-                        "value": "59.0",
-                        "percentage": "1.63%",
+                        "value": "583.0",
+                        "percentage": "15.85%",
                         "color_class": "text-red-500"
                     }
                 },
                 {
                     "route": "SCFI_동남아시아",
-                    "current_index": 1152.0,
-                    "previous_index": 1150.0,
+                    "current_index": 1208.0,
+                    "previous_index": 1152.0,
                     "weekly_change": {
-                        "value": "2.0",
-                        "percentage": "0.17%",
+                        "value": "56.0",
+                        "percentage": "4.86%",
                         "color_class": "text-red-500"
                     }
                 },
                 {
                     "route": "SCFI_중동",
-                    "current_index": 6670.0,
-                    "previous_index": 6583.0,
+                    "current_index": 6786.0,
+                    "previous_index": 6670.0,
                     "weekly_change": {
-                        "value": "87.0",
-                        "percentage": "1.32%",
+                        "value": "116.0",
+                        "percentage": "1.74%",
                         "color_class": "text-red-500"
                     }
                 },
                 {
                     "route": "SCFI_호주/뉴질랜드",
-                    "current_index": 2165.0,
-                    "previous_index": 2334.0,
+                    "current_index": 1667.0,
+                    "previous_index": 2165.0,
                     "weekly_change": {
-                        "value": "-169.0",
-                        "percentage": "-7.24%",
+                        "value": "-498.0",
+                        "percentage": "-23.00%",
                         "color_class": "text-blue-500"
                     }
                 },
                 {
                     "route": "SCFI_남아메리카",
-                    "current_index": 3110.0,
-                    "previous_index": 3667.0,
+                    "current_index": 3612.0,
+                    "previous_index": 3110.0,
                     "weekly_change": {
-                        "value": "-557.0",
-                        "percentage": "-15.19%",
-                        "color_class": "text-blue-500"
+                        "value": "502.0",
+                        "percentage": "16.14%",
+                        "color_class": "text-red-500"
                     }
                 },
                 {
@@ -6452,31 +6486,31 @@
                 },
                 {
                     "route": "SCFI_한국",
-                    "current_index": 284.0,
-                    "previous_index": 290.0,
+                    "current_index": 289.0,
+                    "previous_index": 284.0,
                     "weekly_change": {
-                        "value": "-6.0",
-                        "percentage": "-2.07%",
-                        "color_class": "text-blue-500"
-                    }
-                },
-                {
-                    "route": "SCFI_동부/서부 아프리카",
-                    "current_index": 4465.0,
-                    "previous_index": 4417.0,
-                    "weekly_change": {
-                        "value": "48.0",
-                        "percentage": "1.09%",
+                        "value": "5.0",
+                        "percentage": "1.76%",
                         "color_class": "text-red-500"
                     }
                 },
                 {
-                    "route": "SCFI_남아공",
-                    "current_index": 5629.0,
-                    "previous_index": 5451.0,
+                    "route": "SCFI_동부/서부 아프리카",
+                    "current_index": 4292.0,
+                    "previous_index": 4465.0,
                     "weekly_change": {
-                        "value": "178.0",
-                        "percentage": "3.27%",
+                        "value": "-173.0",
+                        "percentage": "-3.87%",
+                        "color_class": "text-blue-500"
+                    }
+                },
+                {
+                    "route": "SCFI_남아공",
+                    "current_index": 5846.0,
+                    "previous_index": 5629.0,
+                    "weekly_change": {
+                        "value": "217.0",
+                        "percentage": "3.86%",
                         "color_class": "text-red-500"
                     }
                 }
@@ -6915,59 +6949,55 @@
     },
     "weather_data": {
         "current": {
-            "LA_Temperature": "57.49",
-            "LA_WeatherStatus": "맑음(clear sky)",
-            "LA_Humidity": "65",
-            "LA_WindSpeed": "4.61",
+            "LA_Temperature": "61.23",
+            "LA_WeatherStatus": "엷은 안개(mist)",
+            "LA_Humidity": "95",
+            "LA_WindSpeed": "8.05",
             "LA_Pressure": "1014",
-            "LA_Visibility": "6.2",
-            "LA_Sunrise": "6:38:53 AM",
-            "LA_Sunset": "4:44:11 PM"
+            "LA_Visibility": "4",
+            "LA_Sunrise": "6:39:46 AM",
+            "LA_Sunset": "4:44:01 PM"
         },
         "forecast": [
             {
-                "date": "11/29/2026",
-                "min_temp": "57.5",
-                "max_temp": "70.8",
-                "status": "맑음(clear sky)"
-            },
-            {
                 "date": "11/30/2026",
-                "min_temp": "55.2",
-                "max_temp": "67.5",
+                "min_temp": "61.2",
+                "max_temp": "65.4",
                 "status": "약한 비(light rain)"
             },
             {
                 "date": "12/1/2026",
-                "min_temp": "56.7",
-                "max_temp": "58.2",
-                "status": "약한 비(light rain)"
+                "min_temp": "58.4",
+                "max_temp": "63.9",
+                "status": "보통 비(moderate rain)"
             },
             {
                 "date": "12/2/2026",
-                "min_temp": "54.6",
-                "max_temp": "66.6",
-                "status": "보통 비(moderate rain)"
+                "min_temp": "53.9",
+                "max_temp": "65.6",
+                "status": "약한 비(light rain)"
             },
             {
                 "date": "12/3/2026",
                 "min_temp": "55",
-                "max_temp": "67.7",
+                "max_temp": "62.5",
                 "status": "구름 중간(scattered clouds)"
             },
             {
                 "date": "12/4/2026",
-                "min_temp": "58.1",
-                "max_temp": "58.2",
+                "min_temp": "50.1",
+                "max_temp": "63.1",
                 "status": "약한 비(light rain)"
+            },
+            {
+                "date": "12/5/2026",
+                "min_temp": "43.5",
+                "max_temp": "46.8",
+                "status": "맑음(clear sky)"
             }
         ]
     },
     "exchange_rate": [
-        {
-            "date": "2026-10-29",
-            "rate": 1339.0
-        },
         {
             "date": "2026-10-30",
             "rate": 1333.0
@@ -7051,6 +7081,10 @@
         {
             "date": "2026-11-27",
             "rate": 1333.0
+        },
+        {
+            "date": "2026-11-30",
+            "rate": 1329.0
         }
     ]
 }
