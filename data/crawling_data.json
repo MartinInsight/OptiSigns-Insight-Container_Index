@@ -2,23 +2,6 @@
     "chart_data": {
         "KCCI": [
             {
-                "date": "2025-12-01",
-                "KCCI_Composite_Index": 1671,
-                "KCCI_US_West_Coast": 1780,
-                "KCCI_US_East_Coast": 2642,
-                "KCCI_Europe": 2403,
-                "KCCI_Mediterranean": 2836,
-                "KCCI_Middle_East": 2151,
-                "KCCI_Australia": 2889,
-                "KCCI_South_America_East_Coast": 2236,
-                "KCCI_South_America_West_Coast": 2020,
-                "KCCI_South_Africa": 3473,
-                "KCCI_West_Africa": 3433,
-                "KCCI_China": 50,
-                "KCCI_Japan": 214,
-                "KCCI_Southeast_Asia": 916
-            },
-            {
                 "date": "2025-12-08",
                 "KCCI_Composite_Index": 1699,
                 "KCCI_US_West_Coast": 1831,
@@ -6002,6 +5985,30 @@
                 "XSI_North_Europe_US_East_Coast": 2941,
                 "XSI_US_East_Coast_North_Europe": 724,
                 "XSI_North_Europe_South_America_East_Coast": 779
+            },
+            {
+                "date": "2026-11-30",
+                "XSI_Composite_Index": 2477,
+                "XSI_East_Asia_North_Europe": 3366,
+                "XSI_North_Europe_East_Asia": 248,
+                "XSI_East_Asia_US_West_Coast": 7626,
+                "XSI_US_West_Coast_East_Asia": 689,
+                "XSI_East_Asia_South_America_East_Coast": 3420,
+                "XSI_North_Europe_US_East_Coast": 2968,
+                "XSI_US_East_Coast_North_Europe": 723,
+                "XSI_North_Europe_South_America_East_Coast": 777
+            },
+            {
+                "date": "2026-12-01",
+                "XSI_Composite_Index": 2581,
+                "XSI_East_Asia_North_Europe": 3857,
+                "XSI_North_Europe_East_Asia": 228,
+                "XSI_East_Asia_US_West_Coast": 7474,
+                "XSI_US_West_Coast_East_Asia": 707,
+                "XSI_East_Asia_South_America_East_Coast": 3890,
+                "XSI_North_Europe_US_East_Coast": 2944,
+                "XSI_US_East_Coast_North_Europe": 720,
+                "XSI_North_Europe_South_America_East_Coast": 828
             }
         ],
         "MBCI": [
@@ -6836,92 +6843,92 @@
             "rows": [
                 {
                     "route": "XSI_종합지수",
-                    "current_index": 2477.0,
-                    "previous_index": 2526.0,
+                    "current_index": 2581.0,
+                    "previous_index": 2496.0,
                     "weekly_change": {
-                        "value": "-49.0",
-                        "percentage": "-1.92%",
-                        "color_class": "text-blue-500"
-                    }
-                },
-                {
-                    "route": "XSI_동아시아 → 북유럽",
-                    "current_index": 3366.0,
-                    "previous_index": 3400.0,
-                    "weekly_change": {
-                        "value": "-34.0",
-                        "percentage": "-1.00%",
-                        "color_class": "text-blue-500"
-                    }
-                },
-                {
-                    "route": "XSI_북유럽 → 동아시아",
-                    "current_index": 248.0,
-                    "previous_index": 243.0,
-                    "weekly_change": {
-                        "value": "5.0",
-                        "percentage": "2.06%",
+                        "value": "85.0",
+                        "percentage": "3.40%",
                         "color_class": "text-red-500"
                     }
                 },
                 {
-                    "route": "XSI_동아시아 → 미주서안",
-                    "current_index": 7626.0,
-                    "previous_index": 7898.0,
+                    "route": "XSI_동아시아 → 북유럽",
+                    "current_index": 3857.0,
+                    "previous_index": 3384.0,
                     "weekly_change": {
-                        "value": "-272.0",
-                        "percentage": "-3.44%",
+                        "value": "473.0",
+                        "percentage": "13.98%",
+                        "color_class": "text-red-500"
+                    }
+                },
+                {
+                    "route": "XSI_북유럽 → 동아시아",
+                    "current_index": 228.0,
+                    "previous_index": 243.0,
+                    "weekly_change": {
+                        "value": "-15.0",
+                        "percentage": "-6.17%",
+                        "color_class": "text-blue-500"
+                    }
+                },
+                {
+                    "route": "XSI_동아시아 → 미주서안",
+                    "current_index": 7474.0,
+                    "previous_index": 7751.0,
+                    "weekly_change": {
+                        "value": "-277.0",
+                        "percentage": "-3.57%",
                         "color_class": "text-blue-500"
                     }
                 },
                 {
                     "route": "XSI_미주서안 → 동아시아",
-                    "current_index": 689.0,
-                    "previous_index": 698.0,
+                    "current_index": 707.0,
+                    "previous_index": 700.0,
                     "weekly_change": {
-                        "value": "-9.0",
-                        "percentage": "-1.29%",
-                        "color_class": "text-blue-500"
+                        "value": "7.0",
+                        "percentage": "1.00%",
+                        "color_class": "text-red-500"
                     }
                 },
                 {
                     "route": "XSI_동아시아 → 남미동안",
-                    "current_index": 3420.0,
-                    "previous_index": 3545.0,
+                    "current_index": 3890.0,
+                    "previous_index": 3461.0,
                     "weekly_change": {
-                        "value": "-125.0",
-                        "percentage": "-3.53%",
-                        "color_class": "text-blue-500"
+                        "value": "429.0",
+                        "percentage": "12.40%",
+                        "color_class": "text-red-500"
                     }
                 },
                 {
                     "route": "XSI_북유럽 → 미주동안",
-                    "current_index": 2968.0,
-                    "previous_index": 2941.0,
+                    "current_index": 2944.0,
+                    "previous_index": 2933.0,
                     "weekly_change": {
-                        "value": "27.0",
-                        "percentage": "0.92%",
+                        "value": "11.0",
+                        "percentage": "0.38%",
                         "color_class": "text-red-500"
                     }
                 },
                 {
                     "route": "XSI_미주동안 → 북유럽",
-                    "current_index": 723.0,
-                    "previous_index": 700.0,
+                    "current_index": 720.0,
+                    "previous_index": 712.0,
                     "weekly_change": {
-                        "value": "23.0",
-                        "percentage": "3.29%",
+                        "value": "8.0",
+                        "percentage": "1.12%",
                         "color_class": "text-red-500"
                     }
                 },
                 {
                     "route": "XSI_북유럽 → 남미동안",
-                    "current_index": 777.0,
-                    "previous_index": 780.0,
+                    "current_index": 828.0,
+                    "previous_index": 785.0,
                     "weekly_change": {
-                        "value": "-3.0",
-                        "percentage": "-0.38%",
-                        "color_class": "text-blue-500"
+                        "value": "43.0",
+                        "percentage": "5.48%",
+                        "color_class": "text-red-500"
                     }
                 }
             ]
@@ -6949,50 +6956,50 @@
     },
     "weather_data": {
         "current": {
-            "LA_Temperature": "63.12",
-            "LA_WeatherStatus": "엷은 안개(mist)",
-            "LA_Humidity": "92",
-            "LA_WindSpeed": "27.63",
-            "LA_Pressure": "1002",
+            "LA_Temperature": "54.54",
+            "LA_WeatherStatus": "흐림(overcast clouds)",
+            "LA_Humidity": "93",
+            "LA_WindSpeed": "1.01",
+            "LA_Pressure": "1003",
             "LA_Visibility": "6.2",
-            "LA_Sunrise": "6:40:39 AM",
-            "LA_Sunset": "4:43:52 PM"
+            "LA_Sunrise": "6:41:30 AM",
+            "LA_Sunset": "4:43:46 PM"
         },
         "forecast": [
             {
-                "date": "12/1/2026",
-                "min_temp": "58.8",
-                "max_temp": "63.1",
-                "status": "heavy intensity rain"
-            },
-            {
                 "date": "12/2/2026",
                 "min_temp": "54.5",
-                "max_temp": "68.1",
-                "status": "약한 비(light rain)"
+                "max_temp": "63.3",
+                "status": "흐림(overcast clouds)"
             },
             {
                 "date": "12/3/2026",
-                "min_temp": "54.3",
-                "max_temp": "61.5",
+                "min_temp": "57.5",
+                "max_temp": "66.5",
                 "status": "맑음(clear sky)"
             },
             {
                 "date": "12/4/2026",
-                "min_temp": "50.6",
-                "max_temp": "61.1",
-                "status": "약한 비(light rain)"
+                "min_temp": "46.7",
+                "max_temp": "61.4",
+                "status": "구름 많음(broken clouds)"
             },
             {
                 "date": "12/5/2026",
-                "min_temp": "41.9",
-                "max_temp": "59.2",
+                "min_temp": "38.8",
+                "max_temp": "60.7",
                 "status": "맑음(clear sky)"
             },
             {
                 "date": "12/6/2026",
-                "min_temp": "41.9",
-                "max_temp": "45.2",
+                "min_temp": "43.2",
+                "max_temp": "62.3",
+                "status": "흐림(overcast clouds)"
+            },
+            {
+                "date": "12/7/2026",
+                "min_temp": "38.7",
+                "max_temp": "40.2",
                 "status": "맑음(clear sky)"
             }
         ]
@@ -7084,7 +7091,7 @@
         },
         {
             "date": "2026-12-01",
-            "rate": 1328.0
+            "rate": 1327.0
         }
     ]
 }
