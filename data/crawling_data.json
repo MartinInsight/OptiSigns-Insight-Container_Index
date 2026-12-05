@@ -1672,18 +1672,6 @@
         ],
         "WCI": [
             {
-                "date": "2025-12-04",
-                "WCI_Composite_Index": 1927,
-                "WCI_Shanghai_Rotterdam": 2241,
-                "WCI_Rotterdam_Shanghai": 460,
-                "WCI_Shanghai_Genoa": 2648,
-                "WCI_Shanghai_to_Los_Angeles": 2256,
-                "WCI_Los_Angeles_to_Shanghai": 719,
-                "WCI_Shanghai_New_York": 2895,
-                "WCI_New_York_Rotterdam": 916,
-                "WCI_Rotterdam_New_York": 1632
-            },
-            {
                 "date": "2025-12-11",
                 "WCI_Composite_Index": 1957,
                 "WCI_Shanghai_Rotterdam": 2361,
@@ -3302,18 +3290,6 @@
             }
         ],
         "XSI": [
-            {
-                "date": "2025-12-04",
-                "XSI_Composite_Index": 1279,
-                "XSI_East_Asia_North_Europe": 2386,
-                "XSI_North_Europe_East_Asia": 126,
-                "XSI_East_Asia_US_West_Coast": 1998,
-                "XSI_US_West_Coast_East_Asia": 667,
-                "XSI_East_Asia_South_America_East_Coast": 2368,
-                "XSI_North_Europe_US_East_Coast": 1582,
-                "XSI_US_East_Coast_North_Europe": 613,
-                "XSI_North_Europe_South_America_East_Coast": 488
-            },
             {
                 "date": "2025-12-05",
                 "XSI_Composite_Index": 1275,
