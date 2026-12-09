@@ -6026,6 +6026,18 @@
                 "XSI_North_Europe_US_East_Coast": 2937,
                 "XSI_US_East_Coast_North_Europe": 716,
                 "XSI_North_Europe_South_America_East_Coast": 777
+            },
+            {
+                "date": "2026-12-07",
+                "XSI_Composite_Index": 2567,
+                "XSI_East_Asia_North_Europe": 4020,
+                "XSI_North_Europe_East_Asia": 215,
+                "XSI_East_Asia_US_West_Coast": 7051,
+                "XSI_US_West_Coast_East_Asia": 688,
+                "XSI_East_Asia_South_America_East_Coast": 4217,
+                "XSI_North_Europe_US_East_Coast": 2939,
+                "XSI_US_East_Coast_North_Europe": 705,
+                "XSI_North_Europe_South_America_East_Coast": 698
             }
         ],
         "MBCI": [
