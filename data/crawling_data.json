@@ -3275,18 +3275,6 @@
         ],
         "XSI": [
             {
-                "date": "2025-12-09",
-                "XSI_Composite_Index": 1243,
-                "XSI_East_Asia_North_Europe": 2364,
-                "XSI_North_Europe_East_Asia": 129,
-                "XSI_East_Asia_US_West_Coast": 1828,
-                "XSI_US_West_Coast_East_Asia": 651,
-                "XSI_East_Asia_South_America_East_Coast": 2211,
-                "XSI_North_Europe_US_East_Coast": 1573,
-                "XSI_US_East_Coast_North_Europe": 674,
-                "XSI_North_Europe_South_America_East_Coast": 513
-            },
-            {
                 "date": "2025-12-10",
                 "XSI_Composite_Index": 1239,
                 "XSI_East_Asia_North_Europe": 2352,
