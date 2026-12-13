@@ -837,23 +837,6 @@
         ],
         "SCFI": [
             {
-                "date": "2025-12-12",
-                "SCFI_Composite_Index": 1506,
-                "SCFI_US_West_Coast": 1780,
-                "SCFI_US_East_Coast": 2652,
-                "SCFI_North_Europe": 1538,
-                "SCFI_Mediterranean": 2737,
-                "SCFI_Southeast_Asia": 556,
-                "SCFI_Middle_East": 1881,
-                "SCFI_Australia_New_Zealand": 1241,
-                "SCFI_South_America": 1486,
-                "SCFI_Japan_West_Coast": 312.0,
-                "SCFI_Japan_East_Coast": 321,
-                "SCFI_Korea": 139,
-                "SCFI_East_West_Africa": 3393,
-                "SCFI_South_Africa": 2218
-            },
-            {
                 "date": "2025-12-19",
                 "SCFI_Composite_Index": 1553,
                 "SCFI_US_West_Coast": 1992,
@@ -2416,22 +2399,6 @@
             }
         ],
         "FBX": [
-            {
-                "date": "2025-12-12",
-                "FBX_Composite_Index": 1936,
-                "FBX_China_EA_US_West_Coast": 1971,
-                "FBX_US_West_Coast_China_EA": 323,
-                "FBX_China_EA_US_East_Coast": 3161,
-                "FBX_US_East_Coast_China_EA": 398,
-                "FBX_China_EA_North_Europe": 2444,
-                "FBX_North_Europe_China_EA": 449,
-                "FBX_China_EA_Mediterranean": 3338,
-                "FBX_Mediterranean_China_EA": 529,
-                "FBX_US_East_Coast_North_Europe": 569,
-                "FBX_North_Europe_US_East_Coast": 1540,
-                "FBX_Europe_South_America_East_Coast": 1042,
-                "FBX_Europe_South_America_West_Coast": 2343
-            },
             {
                 "date": "2025-12-19",
                 "FBX_Composite_Index": 1934,
@@ -6017,10 +5984,6 @@
         ],
         "MBCI": [
             {
-                "date": "2025-12-12",
-                "MBCI_Value": 1153
-            },
-            {
                 "date": "2025-12-19",
                 "MBCI_Value": 1153
             },
@@ -6964,59 +6927,55 @@
     },
     "weather_data": {
         "current": {
-            "LA_Temperature": "53.19",
+            "LA_Temperature": "51.8",
             "LA_WeatherStatus": "맑음(clear sky)",
-            "LA_Humidity": "54",
+            "LA_Humidity": "33",
             "LA_WindSpeed": "5.75",
-            "LA_Pressure": "1014",
+            "LA_Pressure": "1021",
             "LA_Visibility": "6.2",
-            "LA_Sunrise": "6:49:19 AM",
-            "LA_Sunset": "4:44:24 PM"
+            "LA_Sunrise": "6:50:00 AM",
+            "LA_Sunset": "4:44:38 PM"
         },
         "forecast": [
             {
-                "date": "12/12/2026",
-                "min_temp": "53.2",
-                "max_temp": "63.6",
-                "status": "맑음(clear sky)"
-            },
-            {
                 "date": "12/13/2026",
-                "min_temp": "49.8",
-                "max_temp": "68",
+                "min_temp": "51.6",
+                "max_temp": "63.7",
                 "status": "맑음(clear sky)"
             },
             {
                 "date": "12/14/2026",
-                "min_temp": "42.2",
-                "max_temp": "67.7",
+                "min_temp": "50.7",
+                "max_temp": "73.8",
                 "status": "맑음(clear sky)"
             },
             {
                 "date": "12/15/2026",
-                "min_temp": "47.6",
-                "max_temp": "68.7",
+                "min_temp": "48",
+                "max_temp": "67.9",
                 "status": "맑음(clear sky)"
             },
             {
                 "date": "12/16/2026",
-                "min_temp": "50.3",
-                "max_temp": "70.1",
-                "status": "구름 중간(scattered clouds)"
+                "min_temp": "49.4",
+                "max_temp": "71.6",
+                "status": "맑음(clear sky)"
             },
             {
                 "date": "12/17/2026",
-                "min_temp": "53.6",
-                "max_temp": "55.6",
-                "status": "구름 많음(broken clouds)"
+                "min_temp": "47.8",
+                "max_temp": "69.3",
+                "status": "구름 조금(few clouds)"
+            },
+            {
+                "date": "12/18/2026",
+                "min_temp": "47.4",
+                "max_temp": "49.6",
+                "status": "맑음(clear sky)"
             }
         ]
     },
     "exchange_rate": [
-        {
-            "date": "2026-11-12",
-            "rate": 1334.0
-        },
         {
             "date": "2026-11-13",
             "rate": 1335.0
