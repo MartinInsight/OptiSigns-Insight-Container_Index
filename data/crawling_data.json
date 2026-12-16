@@ -2,23 +2,6 @@
     "chart_data": {
         "KCCI": [
             {
-                "date": "2025-12-15",
-                "KCCI_Composite_Index": 1704,
-                "KCCI_US_West_Coast": 1807,
-                "KCCI_US_East_Coast": 2700,
-                "KCCI_Europe": 2524,
-                "KCCI_Mediterranean": 3413,
-                "KCCI_Middle_East": 2221,
-                "KCCI_Australia": 2708,
-                "KCCI_South_America_East_Coast": 2136,
-                "KCCI_South_America_West_Coast": 1867,
-                "KCCI_South_Africa": 3315,
-                "KCCI_West_Africa": 3422,
-                "KCCI_China": 51,
-                "KCCI_Japan": 214,
-                "KCCI_Southeast_Asia": 963
-            },
-            {
                 "date": "2025-12-22",
                 "KCCI_Composite_Index": 1806,
                 "KCCI_US_West_Coast": 2116,
@@ -3267,18 +3250,6 @@
             }
         ],
         "XSI": [
-            {
-                "date": "2025-12-15",
-                "XSI_Composite_Index": 1231,
-                "XSI_East_Asia_North_Europe": 2519,
-                "XSI_North_Europe_East_Asia": 137,
-                "XSI_East_Asia_US_West_Coast": 1933,
-                "XSI_US_West_Coast_East_Asia": 647,
-                "XSI_East_Asia_South_America_East_Coast": 1889,
-                "XSI_North_Europe_US_East_Coast": 1566,
-                "XSI_US_East_Coast_North_Europe": 678,
-                "XSI_North_Europe_South_America_East_Coast": 477
-            },
             {
                 "date": "2025-12-16",
                 "XSI_Composite_Index": 1268,
