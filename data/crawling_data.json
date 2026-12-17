@@ -3251,18 +3251,6 @@
         ],
         "XSI": [
             {
-                "date": "2025-12-16",
-                "XSI_Composite_Index": 1268,
-                "XSI_East_Asia_North_Europe": 2516,
-                "XSI_North_Europe_East_Asia": 137,
-                "XSI_East_Asia_US_West_Coast": 2049,
-                "XSI_US_West_Coast_East_Asia": 647,
-                "XSI_East_Asia_South_America_East_Coast": 2066,
-                "XSI_North_Europe_US_East_Coast": 1573,
-                "XSI_US_East_Coast_North_Europe": 683,
-                "XSI_North_Europe_South_America_East_Coast": 476
-            },
-            {
                 "date": "2025-12-17",
                 "XSI_Composite_Index": 1273,
                 "XSI_East_Asia_North_Europe": 2522,
@@ -6994,10 +6982,6 @@
     },
     "exchange_rate": [
         {
-            "date": "2026-11-16",
-            "rate": 1336.0
-        },
-        {
             "date": "2026-11-17",
             "rate": 1333.0
         },
@@ -7080,6 +7064,10 @@
         {
             "date": "2026-12-15",
             "rate": 1342.0
+        },
+        {
+            "date": "2026-12-16",
+            "rate": 1354.0
         }
     ]
 }
