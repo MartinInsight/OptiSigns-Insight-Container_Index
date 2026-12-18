@@ -2310,15 +2310,6 @@
         ],
         "BLANKSAILING": [
             {
-                "date": "2026-09-18",
-                "BLANKSAILING_Gemini_Cooperation": 4,
-                "BLANKSAILING_MSC": 7,
-                "BLANKSAILING_OCEAN_Alliance": 14,
-                "BLANKSAILING_Premier_Alliance": 15,
-                "BLANKSAILING_Others_Independent": 12,
-                "BLANKSAILING_Total": 11
-            },
-            {
                 "date": "2026-09-25",
                 "BLANKSAILING_Gemini_Cooperation": 2,
                 "BLANKSAILING_MSC": 3,
@@ -3262,18 +3253,6 @@
             }
         ],
         "XSI": [
-            {
-                "date": "2025-12-17",
-                "XSI_Composite_Index": 1273,
-                "XSI_East_Asia_North_Europe": 2522,
-                "XSI_North_Europe_East_Asia": 139,
-                "XSI_East_Asia_US_West_Coast": 2072,
-                "XSI_US_West_Coast_East_Asia": 647,
-                "XSI_East_Asia_South_America_East_Coast": 2093,
-                "XSI_North_Europe_US_East_Coast": 1576,
-                "XSI_US_East_Coast_North_Europe": 658,
-                "XSI_North_Europe_South_America_East_Coast": 473
-            },
             {
                 "date": "2025-12-18",
                 "XSI_Composite_Index": 1276,
