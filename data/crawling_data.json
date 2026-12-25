@@ -2298,15 +2298,6 @@
         ],
         "BLANKSAILING": [
             {
-                "date": "2026-09-25",
-                "BLANKSAILING_Gemini_Cooperation": 2.0,
-                "BLANKSAILING_MSC": 3.0,
-                "BLANKSAILING_OCEAN_Alliance": 10.0,
-                "BLANKSAILING_Premier_Alliance": 16.0,
-                "BLANKSAILING_Others_Independent": 10.0,
-                "BLANKSAILING_Total": 8.0
-            },
-            {
                 "date": "2026-10-02",
                 "BLANKSAILING_Gemini_Cooperation": 3.0,
                 "BLANKSAILING_MSC": 2.0,
@@ -6920,59 +6911,55 @@
     },
     "weather_data": {
         "current": {
-            "LA_Temperature": "46.69",
+            "LA_Temperature": "47.37",
             "LA_WeatherStatus": "맑음(clear sky)",
-            "LA_Humidity": "34",
-            "LA_WindSpeed": "8.05",
-            "LA_Pressure": "1026",
+            "LA_Humidity": "55",
+            "LA_WindSpeed": "4.61",
+            "LA_Pressure": "1021",
             "LA_Visibility": "6.2",
-            "LA_Sunrise": "6:56:04 AM",
-            "LA_Sunset": "4:49:02 PM"
+            "LA_Sunrise": "6:56:28 AM",
+            "LA_Sunset": "4:49:36 PM"
         },
         "forecast": [
             {
-                "date": "12/24/2026",
-                "min_temp": "46.7",
-                "max_temp": "63",
-                "status": "맑음(clear sky)"
-            },
-            {
                 "date": "12/25/2026",
-                "min_temp": "46.7",
-                "max_temp": "65.8",
+                "min_temp": "47.6",
+                "max_temp": "64.7",
                 "status": "맑음(clear sky)"
             },
             {
                 "date": "12/26/2026",
-                "min_temp": "45.3",
-                "max_temp": "67.9",
-                "status": "맑음(clear sky)"
+                "min_temp": "48.6",
+                "max_temp": "72.7",
+                "status": "구름 중간(scattered clouds)"
             },
             {
                 "date": "12/27/2026",
-                "min_temp": "47.8",
-                "max_temp": "68.9",
+                "min_temp": "48.1",
+                "max_temp": "66.7",
                 "status": "맑음(clear sky)"
             },
             {
                 "date": "12/28/2026",
-                "min_temp": "45.4",
-                "max_temp": "70.5",
+                "min_temp": "46.1",
+                "max_temp": "70.1",
                 "status": "맑음(clear sky)"
             },
             {
                 "date": "12/29/2026",
-                "min_temp": "50.2",
-                "max_temp": "51.6",
-                "status": "구름 중간(scattered clouds)"
+                "min_temp": "48.3",
+                "max_temp": "62.2",
+                "status": "흐림(overcast clouds)"
+            },
+            {
+                "date": "12/30/2026",
+                "min_temp": "52.8",
+                "max_temp": "53.5",
+                "status": "약한 비(light rain)"
             }
         ]
     },
     "exchange_rate": [
-        {
-            "date": "2026-11-24",
-            "rate": 1343.0
-        },
         {
             "date": "2026-11-25",
             "rate": 1345.0
@@ -7056,6 +7043,10 @@
         {
             "date": "2026-12-23",
             "rate": 1337.0
+        },
+        {
+            "date": "2026-12-24",
+            "rate": 1334.0
         }
     ]
 }
