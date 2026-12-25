@@ -6198,6 +6198,10 @@
             {
                 "date": "2026-12-18",
                 "MBCI_Value": 1396
+            },
+            {
+                "date": "2026-12-25",
+                "MBCI_Value": 1396
             }
         ]
     },
@@ -6899,11 +6903,11 @@
                 {
                     "route": "MBCI_종합지수",
                     "current_index": 1396.0,
-                    "previous_index": 1327.0,
+                    "previous_index": 1396.0,
                     "weekly_change": {
-                        "value": "69",
-                        "percentage": "5.20%",
-                        "color_class": "text-red-500"
+                        "value": "0",
+                        "percentage": "0.00%",
+                        "color_class": "text-gray-700"
                     }
                 }
             ]
