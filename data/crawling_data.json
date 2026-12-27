@@ -837,23 +837,6 @@
         ],
         "SCFI": [
             {
-                "date": "2025-12-26",
-                "SCFI_Composite_Index": 1656,
-                "SCFI_US_West_Coast": 2188,
-                "SCFI_US_East_Coast": 3033,
-                "SCFI_North_Europe": 1690,
-                "SCFI_Mediterranean": 3143,
-                "SCFI_Southeast_Asia": 548,
-                "SCFI_Middle_East": 2120,
-                "SCFI_Australia_New_Zealand": 1346,
-                "SCFI_South_America": 1292,
-                "SCFI_Japan_West_Coast": 312.0,
-                "SCFI_Japan_East_Coast": 321,
-                "SCFI_Korea": 138,
-                "SCFI_East_West_Africa": 3201,
-                "SCFI_South_Africa": 2356
-            },
-            {
                 "date": "2026-01-09",
                 "SCFI_Composite_Index": 1647,
                 "SCFI_US_West_Coast": 2218,
@@ -2395,22 +2378,6 @@
             }
         ],
         "FBX": [
-            {
-                "date": "2025-12-26",
-                "FBX_Composite_Index": 2066,
-                "FBX_China_EA_US_West_Coast": 2127,
-                "FBX_US_West_Coast_China_EA": 309,
-                "FBX_China_EA_US_East_Coast": 3069,
-                "FBX_US_East_Coast_China_EA": 397,
-                "FBX_China_EA_North_Europe": 2707,
-                "FBX_North_Europe_China_EA": 458,
-                "FBX_China_EA_Mediterranean": 3850,
-                "FBX_Mediterranean_China_EA": 517,
-                "FBX_US_East_Coast_North_Europe": 498,
-                "FBX_North_Europe_US_East_Coast": 1525,
-                "FBX_Europe_South_America_East_Coast": 875,
-                "FBX_Europe_South_America_West_Coast": 2332
-            },
             {
                 "date": "2026-01-02",
                 "FBX_Composite_Index": 2131,
@@ -5995,10 +5962,6 @@
             }
         ],
         "MBCI": [
-            {
-                "date": "2025-12-26",
-                "MBCI_Value": 1169
-            },
             {
                 "date": "2026-01-02",
                 "MBCI_Value": 1169
