@@ -6882,59 +6882,55 @@
     },
     "weather_data": {
         "current": {
-            "LA_Temperature": "52.65",
+            "LA_Temperature": "55.08",
             "LA_WeatherStatus": "맑음(clear sky)",
-            "LA_Humidity": "58",
-            "LA_WindSpeed": "3.44",
-            "LA_Pressure": "1022",
+            "LA_Humidity": "36",
+            "LA_WindSpeed": "9.22",
+            "LA_Pressure": "1016",
             "LA_Visibility": "6.2",
-            "LA_Sunrise": "6:57:11 AM",
-            "LA_Sunset": "4:50:47 PM"
+            "LA_Sunrise": "6:57:30 AM",
+            "LA_Sunset": "4:51:25 PM"
         },
         "forecast": [
             {
-                "date": "12/27/2026",
-                "min_temp": "52.8",
-                "max_temp": "70.1",
-                "status": "맑음(clear sky)"
-            },
-            {
                 "date": "12/28/2026",
-                "min_temp": "49.4",
-                "max_temp": "72.9",
+                "min_temp": "55.1",
+                "max_temp": "68",
                 "status": "맑음(clear sky)"
             },
             {
                 "date": "12/29/2026",
-                "min_temp": "46.4",
-                "max_temp": "60.3",
-                "status": "보통 비(moderate rain)"
+                "min_temp": "50.2",
+                "max_temp": "63.3",
+                "status": "약한 비(light rain)"
             },
             {
                 "date": "12/30/2026",
-                "min_temp": "51.7",
-                "max_temp": "54.4",
+                "min_temp": "51.3",
+                "max_temp": "55.6",
                 "status": "약한 비(light rain)"
             },
             {
                 "date": "12/31/2026",
                 "min_temp": "54.3",
-                "max_temp": "60.1",
-                "status": "약한 비(light rain)"
+                "max_temp": "58.4",
+                "status": "heavy intensity rain"
             },
             {
                 "date": "1/1/2027",
-                "min_temp": "54",
-                "max_temp": "54.6",
+                "min_temp": "48.2",
+                "max_temp": "56.5",
                 "status": "보통 비(moderate rain)"
+            },
+            {
+                "date": "1/2/2027",
+                "min_temp": "48.6",
+                "max_temp": "48.8",
+                "status": "약한 비(light rain)"
             }
         ]
     },
     "exchange_rate": [
-        {
-            "date": "2026-11-27",
-            "rate": 1333.0
-        },
         {
             "date": "2026-11-30",
             "rate": 1325.0
@@ -7014,6 +7010,10 @@
         {
             "date": "2026-12-25",
             "rate": 1333.0
+        },
+        {
+            "date": "2026-12-28",
+            "rate": 1340.0
         }
     ]
 }
